@@ -14,9 +14,7 @@
   * Created a Post Login custom action:
  ----
 exports.onExecutePostLogin = async (event, api) => {
-
     api.idToken.setCustomClaim("picture", "")
-
 };
 ----
    * In the Client App in Auth0, in Advanced settings, and added Application Metadata, custom key value pair for "Picture" and "null"
